@@ -2,5 +2,13 @@
   "metric": "m",
   "unit": "m",
   "order": "desc",
-  "entries": []
+  "entries": [
+    {
+      "player": "mefinity",
+      "playerId": "1100570656858452058",
+      "score": 69,
+      "proof": "https://example.com",
+      "submittedAt": "2026-02-27T17:37:30.016Z"
+    }
+  ]
 }
